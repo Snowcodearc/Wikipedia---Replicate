@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.Wiki{
+    justify-content: center;
+}
+.Wiki img{
+    position: relative;
+    top: 200px;
+    left:555px; 
+    width: 200px;
+}
+.number{
+    position: absolute;
+}
+.number h2{
+    color: #336bd0;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    align-items: center;
+    font-family: Segoe UI;
+}
+.number p{
+    color:#7182ad;
+    font-size: 13px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#number2{
+    top: 60px;
+    left: 580px;
+}
+#number2 h1{
+    font-size: 32px;
+    font-weight:lighter;
+    text-align: center;
+    display: inline-block;
+    font-family: 'Times New Roman', Times, serif;
+}
+#number2 p{
+    font-size: 15px;
+    font-weight: 100;
+    display: block;
+    text-align: center;
+}
+#number3 {
+    top: 150px;
+    left: 470px;
+}
+#number4{
+    top: 210px;
+    left: 415px;
+}
+#number5{
+    top: 270px;
+    left: 400px;
+}
+#number6{
+    top: 330px;
+    left: 400px ;
+}
+#number7{
+    top: 390px;
+    left: 480px;
+}
+#number8{
+    top:150px;
+    left:750px;
+}
+#number9{
+    top: 210px;
+    left: 800px;
+}
+#number10{
+    top:270px;
+    left: 805px;
+}
+#number11{
+    top:330px;
+    left:802px;
+}
+#number12{
+    top: 390px;
+    left:735px ;
+}
+.search-box {
+  margin: 20px 0;
+  position:absolute;
+  top: 450px;
+  left: 500px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+.search-box button {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-left: none;
+  background: #3366cc;
+  color: white;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.lang-btn {
+  margin-top: 20px;
+  position:absolute;
+  top: 500px;
+  left: 530px;
+}
+
+.lang-btn button {
+  padding: 10px 20px;
+  background: #f8f9fa;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+@media (min-width:0) and (max-width:480px){
+    #Wiki{
+        width: 100px;
+        height: 100px;
+    }
+    #number{
+        width: 100px;
+        height: 100px;
+    }
+}
